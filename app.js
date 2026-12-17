@@ -183,9 +183,9 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   const descriptions = {
-    all: 'Showing all 4 showcase edits: Speed Ramping, Kinetic Subtitles, Cinematic Color Grading, and Narrative Storytelling.',
-    'velocity-type': 'Frame-accurate velocity curves, time remapping, and high-retention kinetic typography (9:16).',
-    'color-story': 'Commercial color grading, LOG tone balancing, and emotional narrative three-act pacing (9:16).'
+    all: 'Showing all 7 showcase edits: Speed Ramping (9:16 & 16:9), Kinetic Subtitles, Cinematic Color Grading, Narrative Storytelling, Varanasi Cut, and Motion Graphics Reel.',
+    'velocity-type': 'Frame-accurate velocity curves, kinetic typography, and 3D motion graphics reels (9:16 & 16:9).',
+    'color-story': 'Commercial color grading, LOG tone balancing, and emotional narrative travel cuts (9:16 & 16:9).'
   };
 
   workTabBtns.forEach(btn => {
@@ -355,7 +355,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const ytEmbed = card.getAttribute('data-video') || '';
       const ytUrl = card.getAttribute('data-yt') || '';
       const localUrl = card.getAttribute('data-local') || '';
-      const isShort = true;
+      const isShort = !card.classList.contains('format-long');
       openVideoModal(title, desc, ytEmbed, ytUrl, localUrl, isShort);
     });
   });
